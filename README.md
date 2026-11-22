@@ -5,6 +5,8 @@ Analysed 100,000 financial transaction records spanning 6 years
 (2018–2023) to uncover trends, segment customers and detect 
 high-value anomalies using Excel and Power Query.
 
+<img width="1105" height="670" alt="dashboard" src="https://github.com/user-attachments/assets/9fd15509-fa06-4e98-a902-e510f3ed4fda" />
+
 ---
 
 ## 🛠️ Tools Used
@@ -71,7 +73,6 @@ Built a professional Excel dashboard featuring:
 - Partial year data (2018 & 2023) must be excluded for accurate trend analysis
 - 10.1% high-value transaction rate warrants periodic monitoring
 
-## 📸 Dashboard Preview
 
-<img width="1105" height="670" alt="dashboard" src="https://github.com/user-attachments/assets/9fd15509-fa06-4e98-a902-e510f3ed4fda" />
+
 
